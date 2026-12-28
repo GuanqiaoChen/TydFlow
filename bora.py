@@ -30,7 +30,7 @@ def fetch(size=DEFAULT):
         if Path(name).name != name:
             raise ValueError(f"Invalid shard name: {name}")
         failed = []
-        for source in MODELS[size]["sources"]:
+        for source in MODELS[size]["sources"] * 3:                              # up to three rounds: a download that breaks off is tried again
             url, tmp = source.replace("{file}", name), root / (name + ".part")
             try:
                 sha = hashlib.sha256()
@@ -39,7 +39,7 @@ def fetch(size=DEFAULT):
                         sha.update(block)
                         out.write(block)
                 if sha.hexdigest() != digest:
-                    raise ValueError("SHA-256 differs")
+                    raise ValueError("incomplete or changed file, SHA-256 differs")
                 tmp.replace(root / name)
                 break
             except (OSError, ValueError, HTTPException) as e:                   # unreachable, cut off or not the released file: next source
