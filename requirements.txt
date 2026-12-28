@@ -1,0 +1,11 @@
+# Python 3.11, install the matching CUDA wheel for your GPU first.
+torch==2.11.0
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==26.0.1
+datasets==5.2.0
+huggingface-hub==2.8.0
+gluonts==0.17.0
+python-dotenv==1.2.4
+toolz==0.12.1
+safetensors==0.8.0

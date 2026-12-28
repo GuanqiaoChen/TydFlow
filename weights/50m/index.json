@@ -1,0 +1,30 @@
+{
+  "model": "Effyic-Bora-1.0-50M",
+  "parameters": 52750961,
+  "config": {
+    "D": 576,
+    "layers": 16,
+    "heads": 9,
+    "ffn": 1536,
+    "Pm": 32,
+    "patches": [
+      8,
+      16,
+      32
+    ],
+    "var_every": 4,
+    "vlogn": 0,
+    "sphase": 0,
+    "roles": 3,
+    "phase": 4,
+    "refine": 3,
+    "cyc": 2,
+    "copy": 1,
+    "nope": 2
+  },
+  "files": {
+    "model-01-of-03.safetensors": "8f7ffd6e784345c881a2dd7ca1552eedc2518a47a8291b527ec6a92a26de9339",
+    "model-02-of-03.safetensors": "7f95d992fe0eaa8a38fc5094e74cade9f0645b545419882340f03d5f19b334c8",
+    "model-03-of-03.safetensors": "a667216882f0fe3f0fc7e9f5f5386dc654f62cec4e69c61181bd0e86e2fed4ba"
+  }
+}

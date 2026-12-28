@@ -1,0 +1,35 @@
+{
+  "model": "Effyic-Bora-1.0-135M",
+  "parameters": 135101521,
+  "config": {
+    "D": 768,
+    "layers": 24,
+    "heads": 12,
+    "ffn": 2048,
+    "Pm": 32,
+    "patches": [
+      8,
+      16,
+      32
+    ],
+    "var_every": 4,
+    "vlogn": 0,
+    "sphase": 0,
+    "roles": 3,
+    "phase": 4,
+    "refine": 3,
+    "cyc": 2,
+    "copy": 1,
+    "nope": 2
+  },
+  "files": {
+    "model-01-of-08.safetensors": "7ffaa57e68109e1b529fa4f2277a508c46ee1beb2ca2c268edd27955c36496d2",
+    "model-02-of-08.safetensors": "3da04ff9cf3742df2ef65be6929558eb4e9a5bd1f5b1dc1d839a7417dcf852b9",
+    "model-03-of-08.safetensors": "a4e0c5c31183d98ec073856148d1672bff2bdb043b49d28815508dfaba68deb4",
+    "model-04-of-08.safetensors": "162d85f21f6b3b2f79477adab1d2b0a6c22141e712e09df72859196b6da852d6",
+    "model-05-of-08.safetensors": "ca4c5e868b097703064bd776d84c06f89727eface7e2981513aa9800dcf1c2db",
+    "model-06-of-08.safetensors": "aa70e25e0b70c03be133f0fb0fc29bf22d41fc2601a45531b4cb9c427e7c006a",
+    "model-07-of-08.safetensors": "53d4b8cfcc0472fc2fc527bc3e1fbaf7325064aad075c175c68f49a12c082170",
+    "model-08-of-08.safetensors": "19e2efae09fa037101c6af8901907c8b9fe5df658bb79d7e62ae58db5754e346"
+  }
+}

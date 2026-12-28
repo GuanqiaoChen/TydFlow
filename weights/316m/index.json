@@ -1,0 +1,44 @@
+{
+  "model": "Effyic-Bora-1.0-316M",
+  "parameters": 315760625,
+  "config": {
+    "D": 1024,
+    "layers": 32,
+    "heads": 16,
+    "ffn": 2752,
+    "Pm": 32,
+    "patches": [
+      8,
+      16,
+      32
+    ],
+    "var_every": 4,
+    "vlogn": 0,
+    "sphase": 0,
+    "roles": 3,
+    "phase": 4,
+    "refine": 3,
+    "cyc": 2,
+    "copy": 1,
+    "nope": 2
+  },
+  "files": {
+    "model-01-of-17.safetensors": "81ed17e517a98113586c24578ceb8474e0a9604c3f670b74aef4c87dbf79694f",
+    "model-02-of-17.safetensors": "ee426833ca437003075934b6e34bac8a0d69265ba34747bbce00583f58087b3e",
+    "model-03-of-17.safetensors": "1fa439f651a77b96eb088220645e53f0b2e7a974905bb26779992c02ecd958fa",
+    "model-04-of-17.safetensors": "29ce7c0a68679d1df83a0e122d4b9e8e9fe651d658f979c5f9206fa7c27fa558",
+    "model-05-of-17.safetensors": "4a5516f965ebf0a549aa1c19060f335adf38db2736fcce484b36dc53ae2a4bbd",
+    "model-06-of-17.safetensors": "140f3d8c36f9d298376cacbb34ab9c03ee0d38fac7575833ec982711f02ee7df",
+    "model-07-of-17.safetensors": "5501b85a09ab7f22dd74106332796da72c1aaa147214aa631cbb174b2ef55f56",
+    "model-08-of-17.safetensors": "90cb2afd14dc8e3b984044ed9f274c95b6b9b93eb3c9cebb554ed1ccbd90de1a",
+    "model-09-of-17.safetensors": "47569502de02f9564ad0bfa73037282f39273b3814a5a89bc3891b1236c03659",
+    "model-10-of-17.safetensors": "de19a37f541d16310db3167aa8eafc52e85f1c11dab2e4fa5f4da4a8e5d4b280",
+    "model-11-of-17.safetensors": "8d4e2646dfdcc7aeda21d1655fc782ea6583ea13b2b4095d3c74536523320ed4",
+    "model-12-of-17.safetensors": "9378a9e171b75f2fac87386ddfe5835891ccf2041aa0cc9f5e3dd268038dd70c",
+    "model-13-of-17.safetensors": "2430d7bf13b03c8f03ac62db369e48132ef359638ee9e8dd11a2b94058b3a29e",
+    "model-14-of-17.safetensors": "3875003765d0e430dd698c847be80575b94ebb7a9189dbee0f69c3b5229046d1",
+    "model-15-of-17.safetensors": "20b6e8fb0ef168a251a3fd3a0ab4b35937456399426d54eb3892903236704747",
+    "model-16-of-17.safetensors": "8557be0b73f8cae9b412b7e2841d697f424c0845595ccb9c179816125a970e75",
+    "model-17-of-17.safetensors": "113723baf83450a45dac02d87b81083fa4deab4af0293182c8bf610d1ca7f905"
+  }
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.safetensors
+*.part
+results/
+datasets/
+hf/

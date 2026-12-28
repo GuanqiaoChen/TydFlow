@@ -1,0 +1,28 @@
+{
+  "model": "Effyic-Bora-1.0-18M",
+  "parameters": 18862609,
+  "config": {
+    "D": 384,
+    "layers": 12,
+    "heads": 6,
+    "ffn": 1024,
+    "Pm": 32,
+    "patches": [
+      8,
+      16,
+      32
+    ],
+    "var_every": 4,
+    "vlogn": 0,
+    "sphase": 0,
+    "roles": 3,
+    "phase": 4,
+    "refine": 3,
+    "cyc": 2,
+    "copy": 1,
+    "nope": 2
+  },
+  "files": {
+    "model-01-of-01.safetensors": "904f20cde1cf04d3f55d0d35b174e1d81a55a463fcbfecdc7c255fb3347ad3a2"
+  }
+}
