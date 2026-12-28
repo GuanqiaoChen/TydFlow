@@ -15,11 +15,11 @@ from gluonts.model import evaluate_forecasts
 from gluonts.model.forecast import QuantileForecast
 from gluonts.time_feature import get_seasonality
 
-from bora import DEFAULT, MAX_HISTORY, MODELS, ROOT, check, fetch, forecast, load
+from tydflow import DEFAULT, MAX_HISTORY, MODELS, ROOT, check, fetch, forecast, load
 from gift.data import Dataset
 from gift.validate_results import EXPECTED_COLUMNS, EXPECTED_DATASETS, METRIC_COLUMNS, validate_submission
 
-REPO = "GuanqiaoChen/Effyic-Bora"
+REPO = "GuanqiaoChen/TydFlow"
 DATA_REV = "30841734ac5cfddbd0c3bad6d09d2b6b32becbb0"
 Q = [i / 10 for i in range(1, 10)]
 logging.getLogger("gluonts.model.forecast").setLevel(logging.ERROR)
@@ -82,7 +82,7 @@ def run():
     p.add_argument("--only", nargs="+", choices=list(EXPECTED_DATASETS))
     p.add_argument("--verify", action="store_true", help="Check all shards, forecast two configurations and compare them with the reference of this size")
     p.add_argument("--submission", action="store_true", help="Verify public access and generate the two-file entry")
-    p.add_argument("--org", default="Effyic (Guanqiao Chen)")
+    p.add_argument("--org", default="Effyic")
     args = p.parse_args()
     args.weights = args.weights or fetch(args.model)
     if args.verify:
@@ -154,7 +154,7 @@ def package(args, info, csv_file):
     with urlopen(f"https://api.github.com/repos/{REPO}/commits/main", timeout=30) as response:
         commit = json.load(response)["sha"]
     index = f"weights/{args.model}/index.json"
-    for name in ("evaluate.py", "bora.py", "model.py", "model3.py", "infer3.py", "cal.py", "models.json", index):
+    for name in ("evaluate.py", "tydflow.py", "model.py", "model3.py", "infer3.py", "cal.py", "models.json", index):
         with urlopen(f"https://raw.githubusercontent.com/{REPO}/{commit}/{name}", timeout=30) as response:
             if response.read().replace(b"\r\n", b"\n") != (ROOT / name).read_bytes().replace(b"\r\n", b"\n"):
                 raise ValueError(f"Local and public {name} differ")

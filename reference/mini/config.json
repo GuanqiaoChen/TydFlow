@@ -1,5 +1,5 @@
 {
-  "model": "Effyic-Bora-1.0-316M",
+  "model": "TydFlow-1.0-Mini",
   "model_type": "pretrained",
   "model_dtype": "bfloat16",
   "testdata_leakage": "No"

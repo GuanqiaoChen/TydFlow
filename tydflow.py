@@ -11,11 +11,11 @@ import torch
 from safetensors.torch import load_file
 
 from infer3 import predict3
-from model3 import EffyicBora, Config
+from model3 import Config, TydFlow
 
 ROOT = Path(__file__).resolve().parent
 MODELS = json.loads((ROOT / "models.json").read_text(encoding="utf8"))      # the sizes of the family, see models.json
-DEFAULT = "316m"
+DEFAULT = "base"
 MAX_HISTORY = 140_000                                   # steps of history that are kept per series
 DAY, T0 = pd.Timedelta("1D"), pd.Timestamp("2001-01-01")
 
@@ -71,7 +71,7 @@ def load(size=DEFAULT, device="cpu", weights=None):
         sd.update(part)
     cfg = Config(**spec["config"])
     cfg.patches = tuple(cfg.patches)
-    model = EffyicBora(cfg)
+    model = TydFlow(cfg)
     model.load_state_dict(sd, strict=True)
     shape = {k: spec["config"][k] for k in MODELS[size]["config"]}
     if shape != MODELS[size]["config"] or sum(p.numel() for p in model.parameters()) != spec["parameters"]:

@@ -1,4 +1,4 @@
-"""Effyic-Bora: a causal, multi-resolution state model for time series.
+"""TydFlow: a causal, multi-resolution state model for time series.
 
 Token = one variate x one patch.  The same weights read a series at several patch sizes that divide Pm.  An observed patch corrects the
 hidden state, a missing patch only propagates it, so forecasting is a run of missing patches at the end of the series.
@@ -325,7 +325,7 @@ class Block(nn.Module):
         return x + self.f(self.n3(x))
 
 
-class EffyicBora(nn.Module):
+class TydFlow(nn.Module):
     def __init__(self, c: Config):
         super().__init__()
         self.c = c

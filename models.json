@@ -1,6 +1,6 @@
 {
-  "316m": {
-    "name": "Effyic-Bora-1.0-316M",
+  "base": {
+    "name": "TydFlow-1.0-Base",
     "parameters": 315711374,
     "config": {
       "D": 1024,
@@ -8,14 +8,14 @@
       "heads": 16,
       "ffn": 2752
     },
-    "page": "https://huggingface.co/chenguanqiao55/Effyic-Bora-1.0",
+    "page": "https://huggingface.co/chenguanqiao55/TydFlow-1.0",
     "sources": [
-      "https://huggingface.co/chenguanqiao55/Effyic-Bora-1.0/resolve/main/316m/{file}",
-      "https://github.com/GuanqiaoChen/Effyic-Bora/releases/download/v1.0/Effyic-Bora-1.0-316M--{file}"
+      "https://huggingface.co/chenguanqiao55/TydFlow-1.0/resolve/main/base/{file}",
+      "https://github.com/GuanqiaoChen/TydFlow/releases/download/v1.0/TydFlow-1.0-Base--{file}"
     ]
   },
-  "135m": {
-    "name": "Effyic-Bora-1.0-135M",
+  "small": {
+    "name": "TydFlow-1.0-Small",
     "parameters": 135101521,
     "config": {
       "D": 768,
@@ -23,14 +23,14 @@
       "heads": 12,
       "ffn": 2048
     },
-    "page": "https://huggingface.co/chenguanqiao55/Effyic-Bora-1.0",
+    "page": "https://huggingface.co/chenguanqiao55/TydFlow-1.0",
     "sources": [
-      "https://huggingface.co/chenguanqiao55/Effyic-Bora-1.0/resolve/main/135m/{file}",
-      "https://github.com/GuanqiaoChen/Effyic-Bora/releases/download/v1.0/Effyic-Bora-1.0-135M--{file}"
+      "https://huggingface.co/chenguanqiao55/TydFlow-1.0/resolve/main/small/{file}",
+      "https://github.com/GuanqiaoChen/TydFlow/releases/download/v1.0/TydFlow-1.0-Small--{file}"
     ]
   },
-  "50m": {
-    "name": "Effyic-Bora-1.0-50M",
+  "mini": {
+    "name": "TydFlow-1.0-Mini",
     "parameters": 52750961,
     "config": {
       "D": 576,
@@ -38,14 +38,14 @@
       "heads": 9,
       "ffn": 1536
     },
-    "page": "https://huggingface.co/chenguanqiao55/Effyic-Bora-1.0",
+    "page": "https://huggingface.co/chenguanqiao55/TydFlow-1.0",
     "sources": [
-      "https://huggingface.co/chenguanqiao55/Effyic-Bora-1.0/resolve/main/50m/{file}",
-      "https://github.com/GuanqiaoChen/Effyic-Bora/releases/download/v1.0/Effyic-Bora-1.0-50M--{file}"
+      "https://huggingface.co/chenguanqiao55/TydFlow-1.0/resolve/main/mini/{file}",
+      "https://github.com/GuanqiaoChen/TydFlow/releases/download/v1.0/TydFlow-1.0-Mini--{file}"
     ]
   },
-  "18m": {
-    "name": "Effyic-Bora-1.0-18M",
+  "tiny": {
+    "name": "TydFlow-1.0-Tiny",
     "parameters": 18862609,
     "config": {
       "D": 384,
@@ -53,10 +53,10 @@
       "heads": 6,
       "ffn": 1024
     },
-    "page": "https://huggingface.co/chenguanqiao55/Effyic-Bora-1.0",
+    "page": "https://huggingface.co/chenguanqiao55/TydFlow-1.0",
     "sources": [
-      "https://huggingface.co/chenguanqiao55/Effyic-Bora-1.0/resolve/main/18m/{file}",
-      "https://github.com/GuanqiaoChen/Effyic-Bora/releases/download/v1.0/Effyic-Bora-1.0-18M--{file}"
+      "https://huggingface.co/chenguanqiao55/TydFlow-1.0/resolve/main/tiny/{file}",
+      "https://github.com/GuanqiaoChen/TydFlow/releases/download/v1.0/TydFlow-1.0-Tiny--{file}"
     ]
   }
 }

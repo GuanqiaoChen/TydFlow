@@ -1,5 +1,5 @@
 {
-  "model": "Effyic-Bora-1.0-50M",
+  "model": "TydFlow-1.0-Mini",
   "parameters": 52750961,
   "config": {
     "D": 576,
