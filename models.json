@@ -1,7 +1,7 @@
 {
   "316m": {
     "name": "Effyic-Bora-1.0-316M",
-    "parameters": 315760625,
+    "parameters": 315711374,
     "config": {
       "D": 1024,
       "layers": 32,
